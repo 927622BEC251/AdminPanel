@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AdminPanel Selenium Suite" parallel="methods" thread-count="2">
+    <listeners>
+        <listener class-name="com.adminpanel.listeners.TestListener"/>
+    </listeners>
+
+    <test name="AdminPanel Functional Regression">
+        <classes>
+            <class name="com.adminpanel.tests.DashboardTests"/>
+            <class name="com.adminpanel.tests.FormTests"/>
+            <class name="com.adminpanel.tests.TableTests"/>
+            <class name="com.adminpanel.tests.AlertTests"/>
+            <class name="com.adminpanel.tests.DynamicTests"/>
+            <class name="com.adminpanel.tests.FrameTests"/>
+            <class name="com.adminpanel.tests.EvidenceFailureTests"/>
+        </classes>
+    </test>
+</suite>

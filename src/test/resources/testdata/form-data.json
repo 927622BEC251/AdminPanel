@@ -1,0 +1,46 @@
+[
+  {
+    "caseName": "standard-admin-profile",
+    "username": "admin_primary",
+    "password": "Admin@12345",
+    "comments": "Verified dashboard user with multiline-safe notes.",
+    "checkboxValues": ["cb1", "cb3"],
+    "radioValue": "rd1",
+    "multiSelectValues": ["ms1", "ms4"],
+    "dropdownValue": "dd5",
+    "expectedDropdown": "dd5"
+  },
+  {
+    "caseName": "auditor-boundary-text",
+    "username": "audit_user_2026",
+    "password": "Audit@Boundary99",
+    "comments": "Boundary note 0123456789 ABC xyz.",
+    "checkboxValues": ["cb2"],
+    "radioValue": "rd3",
+    "multiSelectValues": ["ms2", "ms3"],
+    "dropdownValue": "dd2",
+    "expectedDropdown": "dd2"
+  },
+  {
+    "caseName": "ops-minimal-selection",
+    "username": "ops",
+    "password": "Ops@1",
+    "comments": "Small valid submission.",
+    "checkboxValues": ["cb3"],
+    "radioValue": "rd2",
+    "multiSelectValues": ["ms4"],
+    "dropdownValue": "dd3",
+    "expectedDropdown": "dd3"
+  },
+  {
+    "caseName": "unicode-safe-business-text",
+    "username": "business_user",
+    "password": "Business@2026",
+    "comments": "ASCII-safe symbols !@#$% for validation.",
+    "checkboxValues": ["cb1", "cb2", "cb3"],
+    "radioValue": "rd1",
+    "multiSelectValues": ["ms1", "ms2", "ms4"],
+    "dropdownValue": "dd6",
+    "expectedDropdown": "dd6"
+  }
+]

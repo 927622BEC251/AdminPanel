@@ -1,0 +1,313 @@
+<html>
+<head>
+<title>TestNG:  AdminPanel Functional Regression</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>AdminPanel Functional Regression</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>30/2/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun May 17 09:57:35 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>98 seconds (98705 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.adminpanel.tests.EvidenceFailureTests.intentionalDashboardTitleFailureForScreenshotEvidence()'><b>intentionalDashboardTitleFailureForScreenshotEvidence</b><br>Test class: com.adminpanel.tests.EvidenceFailureTests<br>Test method: Intentional failure to prove screenshot capture and report failure styling</td>
+<td><div><pre>java.lang.AssertionError: expected [Impossible Admin Dashboard Title] but found [Software Testing Practice Pages]
+	at com.adminpanel.tests.EvidenceFailureTests.intentionalDashboardTitleFailureForScreenshotEvidence(EvidenceFailureTests.java:13)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace40372045", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace40372045'><pre>java.lang.AssertionError: expected [Impossible Admin Dashboard Title] but found [Software Testing Practice Pages]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at com.adminpanel.tests.EvidenceFailureTests.intentionalDashboardTitleFailureForScreenshotEvidence(EvidenceFailureTests.java:13)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>3</td>
+<td>com.adminpanel.tests.EvidenceFailureTests@1d2adfbe</td></tr>
+<tr>
+<td title='com.adminpanel.tests.EvidenceFailureTests.intentionalPromptFailureForScreenshotEvidence()'><b>intentionalPromptFailureForScreenshotEvidence</b><br>Test class: com.adminpanel.tests.EvidenceFailureTests<br>Test method: Intentional failure to prove prompt screenshot attachment in ExtentReports</td>
+<td><div><pre>java.lang.AssertionError: expected [This value is intentionally wrong for screenshot evidence] but found [AdminPanel prompt evidence]
+	at com.adminpanel.tests.EvidenceFailureTests.intentionalPromptFailureForScreenshotEvidence(EvidenceFailureTests.java:20)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace940259469", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace940259469'><pre>java.lang.AssertionError: expected [This value is intentionally wrong for screenshot evidence] but found [AdminPanel prompt evidence]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at com.adminpanel.tests.EvidenceFailureTests.intentionalPromptFailureForScreenshotEvidence(EvidenceFailureTests.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>4</td>
+<td>com.adminpanel.tests.EvidenceFailureTests@1d2adfbe</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.resetButtonShouldRestoreDefaults()'><b>resetButtonShouldRestoreDefaults</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Verify reset restores form defaults</td>
+<td></td>
+<td>4</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.TableTests.dynamicTableShouldRefreshWithCustomData()'><b>dynamicTableShouldRefreshWithCustomData</b><br>Test class: com.adminpanel.tests.TableTests<br>Test method: Verify dynamic table can be rebuilt with admin audit data</td>
+<td></td>
+<td>5</td>
+<td>com.adminpanel.tests.TableTests@36bc55de</td></tr>
+<tr>
+<td title='com.adminpanel.tests.TableTests.staticTableAmountColumnShouldBeSortableForValidation()'><b>staticTableAmountColumnShouldBeSortableForValidation</b><br>Test class: com.adminpanel.tests.TableTests<br>Test method: Verify amount column data can be sorted for table validation</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.TableTests@36bc55de</td></tr>
+<tr>
+<td title='com.adminpanel.tests.AlertTests.alertShouldBeAcceptedWithExpectedMessage()'><b>alertShouldBeAcceptedWithExpectedMessage</b><br>Test class: com.adminpanel.tests.AlertTests<br>Test method: Accept alert and verify alert text</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.AlertTests@564fabc8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.TableTests.generatedTableShouldExposeRowDataAndCopyControl()'><b>generatedTableShouldExposeRowDataAndCopyControl</b><br>Test class: com.adminpanel.tests.TableTests<br>Test method: Verify generated table contains expected row data and widget control</td>
+<td></td>
+<td>5</td>
+<td>com.adminpanel.tests.TableTests@36bc55de</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.formDefaultValuesShouldBePresent()'><b>formDefaultValuesShouldBePresent</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Verify form opens with expected default comment and selections</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.TableTests.staticTableRowsShouldBeDisplayed()'><b>staticTableRowsShouldBeDisplayed</b><br>Test class: com.adminpanel.tests.TableTests<br>Test method: Verify static table rows are displayed</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.TableTests@36bc55de</td></tr>
+<tr>
+<td title='com.adminpanel.tests.TableTests.staticTableHeadersShouldBePresent()'><b>staticTableHeadersShouldBePresent</b><br>Test class: com.adminpanel.tests.TableTests<br>Test method: Verify static table headers are present</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.TableTests@36bc55de</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DynamicTests.countdownComponentShouldBecomeVisible()'><b>countdownComponentShouldBecomeVisible</b><br>Test class: com.adminpanel.tests.DynamicTests<br>Test method: Verify countdown component becomes visible without redirect</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.DynamicTests@16d04d3d</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.dropdownSelectionShouldRoundTrip()'><b>dropdownSelectionShouldRoundTrip</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Verify selected dropdown value is reflected after submit</td>
+<td></td>
+<td>5</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.submitValidFormShouldShowSubmittedValues()'><b>submitValidFormShouldShowSubmittedValues</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Submit the HTML form with external JSON data and verify confirmation output<br>Parameters: {caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified dashboard user with multiline-safe notes., checkboxValues=[cb1, cb3], radioValue=rd1, multiSelectValues=[ms1, ms4], dropdownValue=dd5, expectedDropdown=dd5}</td>
+<td></td>
+<td>9</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.AlertTests.promptShouldReturnEnteredText()'><b>promptShouldReturnEnteredText</b><br>Test class: com.adminpanel.tests.AlertTests<br>Test method: Prompt dialog should echo entered text</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.AlertTests@564fabc8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.submitValidFormShouldShowSubmittedValues()'><b>submitValidFormShouldShowSubmittedValues</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Submit the HTML form with external JSON data and verify confirmation output<br>Parameters: {caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Boundary note 0123456789 ABC xyz., checkboxValues=[cb2], radioValue=rd3, multiSelectValues=[ms2, ms3], dropdownValue=dd2, expectedDropdown=dd2}</td>
+<td></td>
+<td>9</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DashboardTests.dashboardHeadingShouldBeVisible()'><b>dashboardHeadingShouldBeVisible</b><br>Test class: com.adminpanel.tests.DashboardTests<br>Test method: Verify AdminPanel practice dashboard loads with expected heading</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.DashboardTests@694abbdc</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FrameTests.firstIframeContentShouldBeReadable()'><b>firstIframeContentShouldBeReadable</b><br>Test class: com.adminpanel.tests.FrameTests<br>Test method: Switch to iframe and verify text content is readable</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.FrameTests@49ec71f8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.submitValidFormShouldShowSubmittedValues()'><b>submitValidFormShouldShowSubmittedValues</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Submit the HTML form with external JSON data and verify confirmation output<br>Parameters: {caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., checkboxValues=[cb3], radioValue=rd2, multiSelectValues=[ms4], dropdownValue=dd3, expectedDropdown=dd3}</td>
+<td></td>
+<td>8</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.AlertTests.confirmShouldReturnFalseWhenDismissed()'><b>confirmShouldReturnFalseWhenDismissed</b><br>Test class: com.adminpanel.tests.AlertTests<br>Test method: Dismiss confirm dialog and verify false result</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.AlertTests@564fabc8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DashboardTests.dashboardPrimaryNavigationShouldBeVisible()'><b>dashboardPrimaryNavigationShouldBeVisible</b><br>Test class: com.adminpanel.tests.DashboardTests<br>Test method: Verify primary navigation areas are visible on the dashboard</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.DashboardTests@694abbdc</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.emptyFormSubmissionShouldReachResultsPage()'><b>emptyFormSubmissionShouldReachResultsPage</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Submit empty form and verify the application still returns a submitted values page</td>
+<td></td>
+<td>4</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DynamicTests.dynamicInstructionMessageShouldBeVisible()'><b>dynamicInstructionMessageShouldBeVisible</b><br>Test class: com.adminpanel.tests.DynamicTests<br>Test method: Verify dynamic page instruction message is visible before interaction</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.DynamicTests@16d04d3d</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FrameTests.defaultContentShouldRemainAccessibleAfterFrameSwitch()'><b>defaultContentShouldRemainAccessibleAfterFrameSwitch</b><br>Test class: com.adminpanel.tests.FrameTests<br>Test method: Switch back to default content and verify main page remains accessible</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.FrameTests@49ec71f8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.TableTests.staticTableFirstCellShouldMatchExpectedData()'><b>staticTableFirstCellShouldMatchExpectedData</b><br>Test class: com.adminpanel.tests.TableTests<br>Test method: Verify first row data is accessible</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.TableTests@36bc55de</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DynamicTests.dynamicButtonSequenceShouldComplete()'><b>dynamicButtonSequenceShouldComplete</b><br>Test class: com.adminpanel.tests.DynamicTests<br>Test method: Click all dynamically appearing buttons and verify completion message</td>
+<td></td>
+<td>10</td>
+<td>com.adminpanel.tests.DynamicTests@16d04d3d</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DashboardTests.dashboardPagesAreaShouldOpen()'><b>dashboardPagesAreaShouldOpen</b><br>Test class: com.adminpanel.tests.DashboardTests<br>Test method: Verify dashboard can navigate to Pages area</td>
+<td></td>
+<td>7</td>
+<td>com.adminpanel.tests.DashboardTests@694abbdc</td></tr>
+<tr>
+<td title='com.adminpanel.tests.AlertTests.alertAcceptanceShouldUpdateExplanation()'><b>alertAcceptanceShouldUpdateExplanation</b><br>Test class: com.adminpanel.tests.AlertTests<br>Test method: Accept alert and verify result explanation</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.AlertTests@564fabc8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.DynamicTests.javascriptRedirectShouldReachDestination()'><b>javascriptRedirectShouldReachDestination</b><br>Test class: com.adminpanel.tests.DynamicTests<br>Test method: Verify redirect lands on expected destination</td>
+<td></td>
+<td>6</td>
+<td>com.adminpanel.tests.DynamicTests@16d04d3d</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FrameTests.iframeShouldExposeNestedContent()'><b>iframeShouldExposeNestedContent</b><br>Test class: com.adminpanel.tests.FrameTests<br>Test method: Verify iframe has accessible list or text content</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.FrameTests@49ec71f8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FrameTests.framePageHeadingShouldBeVisible()'><b>framePageHeadingShouldBeVisible</b><br>Test class: com.adminpanel.tests.FrameTests<br>Test method: Verify main frame page heading is available</td>
+<td></td>
+<td>2</td>
+<td>com.adminpanel.tests.FrameTests@49ec71f8</td></tr>
+<tr>
+<td title='com.adminpanel.tests.FormTests.submitValidFormShouldShowSubmittedValues()'><b>submitValidFormShouldShowSubmittedValues</b><br>Test class: com.adminpanel.tests.FormTests<br>Test method: Submit the HTML form with external JSON data and verify confirmation output<br>Parameters: {caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII-safe symbols !@#$% for validation., checkboxValues=[cb1, cb2, cb3], radioValue=rd1, multiSelectValues=[ms1, ms2, ms4], dropdownValue=dd6, expectedDropdown=dd6}</td>
+<td></td>
+<td>7</td>
+<td>com.adminpanel.tests.FormTests@1189dd52</td></tr>
+<tr>
+<td title='com.adminpanel.tests.AlertTests.confirmShouldReturnTrueWhenAccepted()'><b>confirmShouldReturnTrueWhenAccepted</b><br>Test class: com.adminpanel.tests.AlertTests<br>Test method: Accept confirm dialog and verify true result</td>
+<td></td>
+<td>3</td>
+<td>com.adminpanel.tests.AlertTests@564fabc8</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="32" passed="30" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-17T09:57:35 IST" name="AdminPanel Selenium Suite" finished-at="2026-05-17T09:59:13 IST" duration-ms="98705">
+    <groups>
+    </groups>
+    <test started-at="2026-05-17T09:57:35 IST" name="AdminPanel Functional Regression" finished-at="2026-05-17T09:59:13 IST" duration-ms="98705">
+      <class name="com.adminpanel.tests.FormTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:46 IST" name="setUp" finished-at="2026-05-17T09:57:47 IST" duration-ms="1293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dropdownSelectionShouldRoundTrip()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:47 IST" name="dropdownSelectionShouldRoundTrip" description="Verify selected dropdown value is reflected after submit" finished-at="2026-05-17T09:57:52 IST" duration-ms="5487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdownSelectionShouldRoundTrip -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:47 IST" name="setUp" finished-at="2026-05-17T09:57:48 IST" duration-ms="956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyFormSubmissionShouldReachResultsPage()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:48 IST" name="emptyFormSubmissionShouldReachResultsPage" description="Submit empty form and verify the application still returns a submitted values page" finished-at="2026-05-17T09:57:53 IST" duration-ms="4592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFormSubmissionShouldReachResultsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:52 IST" name="tearDown" finished-at="2026-05-17T09:57:53 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:53 IST" name="setUp" finished-at="2026-05-17T09:57:54 IST" duration-ms="998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:53 IST" name="tearDown" finished-at="2026-05-17T09:57:53 IST" duration-ms="429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:53 IST" name="setUp" finished-at="2026-05-17T09:57:55 IST" duration-ms="1190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="formDefaultValuesShouldBePresent()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:54 IST" name="formDefaultValuesShouldBePresent" description="Verify form opens with expected default comment and selections" finished-at="2026-05-17T09:57:57 IST" duration-ms="2926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- formDefaultValuesShouldBePresent -->
+        <test-method signature="resetButtonShouldRestoreDefaults()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:55 IST" name="resetButtonShouldRestoreDefaults" description="Verify reset restores form defaults" finished-at="2026-05-17T09:57:59 IST" duration-ms="4135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetButtonShouldRestoreDefaults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:57 IST" name="tearDown" finished-at="2026-05-17T09:57:57 IST" duration-ms="427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:57 IST" name="setUp" finished-at="2026-05-17T09:57:58 IST" duration-ms="932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="submitValidFormShouldShowSubmittedValues(java.util.Map)[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:58 IST" name="submitValidFormShouldShowSubmittedValues" description="Submit the HTML form with external JSON data and verify confirmation output" data-provider="validFormData" finished-at="2026-05-17T09:58:07 IST" duration-ms="9151" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified dashboard user with multiline-safe notes., checkboxValues=[cb1, cb3], radioValue=rd1, multiSelectValues=[ms1, ms4], dropdownValue=dd5, expectedDropdown=dd5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitValidFormShouldShowSubmittedValues -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:57:59 IST" name="tearDown" finished-at="2026-05-17T09:57:59 IST" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:07 IST" name="tearDown" finished-at="2026-05-17T09:58:08 IST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:08 IST" name="setUp" finished-at="2026-05-17T09:58:09 IST" duration-ms="956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="submitValidFormShouldShowSubmittedValues(java.util.Map)[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:09 IST" name="submitValidFormShouldShowSubmittedValues" description="Submit the HTML form with external JSON data and verify confirmation output" data-provider="validFormData" finished-at="2026-05-17T09:58:18 IST" duration-ms="9351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Boundary note 0123456789 ABC xyz., checkboxValues=[cb2], radioValue=rd3, multiSelectValues=[ms2, ms3], dropdownValue=dd2, expectedDropdown=dd2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitValidFormShouldShowSubmittedValues -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:18 IST" name="tearDown" finished-at="2026-05-17T09:58:18 IST" duration-ms="476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:18 IST" name="setUp" finished-at="2026-05-17T09:58:19 IST" duration-ms="1068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="submitValidFormShouldShowSubmittedValues(java.util.Map)[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:19 IST" name="submitValidFormShouldShowSubmittedValues" description="Submit the HTML form with external JSON data and verify confirmation output" data-provider="validFormData" finished-at="2026-05-17T09:58:27 IST" duration-ms="8038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., checkboxValues=[cb3], radioValue=rd2, multiSelectValues=[ms4], dropdownValue=dd3, expectedDropdown=dd3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitValidFormShouldShowSubmittedValues -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:27 IST" name="tearDown" finished-at="2026-05-17T09:58:28 IST" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:28 IST" name="setUp" finished-at="2026-05-17T09:58:29 IST" duration-ms="1072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="submitValidFormShouldShowSubmittedValues(java.util.Map)[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:29 IST" name="submitValidFormShouldShowSubmittedValues" description="Submit the HTML form with external JSON data and verify confirmation output" data-provider="validFormData" finished-at="2026-05-17T09:58:36 IST" duration-ms="7457" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII-safe symbols !@#$% for validation., checkboxValues=[cb1, cb2, cb3], radioValue=rd1, multiSelectValues=[ms1, ms2, ms4], dropdownValue=dd6, expectedDropdown=dd6}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitValidFormShouldShowSubmittedValues -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FormTests@1189dd52]" started-at="2026-05-17T09:58:36 IST" name="tearDown" finished-at="2026-05-17T09:58:37 IST" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.FormTests -->
+      <class name="com.adminpanel.tests.TableTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:57:59 IST" name="setUp" finished-at="2026-05-17T09:58:00 IST" duration-ms="932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dynamicTableShouldRefreshWithCustomData()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:00 IST" name="dynamicTableShouldRefreshWithCustomData" description="Verify dynamic table can be rebuilt with admin audit data" finished-at="2026-05-17T09:58:06 IST" duration-ms="5897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dynamicTableShouldRefreshWithCustomData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:06 IST" name="tearDown" finished-at="2026-05-17T09:58:06 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:06 IST" name="setUp" finished-at="2026-05-17T09:58:07 IST" duration-ms="931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="generatedTableShouldExposeRowDataAndCopyControl()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:07 IST" name="generatedTableShouldExposeRowDataAndCopyControl" description="Verify generated table contains expected row data and widget control" finished-at="2026-05-17T09:58:13 IST" duration-ms="5663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generatedTableShouldExposeRowDataAndCopyControl -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:13 IST" name="tearDown" finished-at="2026-05-17T09:58:13 IST" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:13 IST" name="setUp" finished-at="2026-05-17T09:58:14 IST" duration-ms="888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="staticTableAmountColumnShouldBeSortableForValidation()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:14 IST" name="staticTableAmountColumnShouldBeSortableForValidation" description="Verify amount column data can be sorted for table validation" finished-at="2026-05-17T09:58:16 IST" duration-ms="2548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- staticTableAmountColumnShouldBeSortableForValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:16 IST" name="tearDown" finished-at="2026-05-17T09:58:17 IST" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:17 IST" name="setUp" finished-at="2026-05-17T09:58:17 IST" duration-ms="927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="staticTableFirstCellShouldMatchExpectedData()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:17 IST" name="staticTableFirstCellShouldMatchExpectedData" description="Verify first row data is accessible" finished-at="2026-05-17T09:58:21 IST" duration-ms="3139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- staticTableFirstCellShouldMatchExpectedData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:21 IST" name="tearDown" finished-at="2026-05-17T09:58:21 IST" duration-ms="367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:21 IST" name="setUp" finished-at="2026-05-17T09:58:22 IST" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="staticTableHeadersShouldBePresent()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:22 IST" name="staticTableHeadersShouldBePresent" description="Verify static table headers are present" finished-at="2026-05-17T09:58:24 IST" duration-ms="2402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- staticTableHeadersShouldBePresent -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:24 IST" name="tearDown" finished-at="2026-05-17T09:58:25 IST" duration-ms="310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:25 IST" name="setUp" finished-at="2026-05-17T09:58:26 IST" duration-ms="984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="staticTableRowsShouldBeDisplayed()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:26 IST" name="staticTableRowsShouldBeDisplayed" description="Verify static table rows are displayed" finished-at="2026-05-17T09:58:28 IST" duration-ms="2307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- staticTableRowsShouldBeDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.TableTests@36bc55de]" started-at="2026-05-17T09:58:28 IST" name="tearDown" finished-at="2026-05-17T09:58:29 IST" duration-ms="1397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.TableTests -->
+      <class name="com.adminpanel.tests.AlertTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:29 IST" name="setUp" finished-at="2026-05-17T09:58:30 IST" duration-ms="1031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="alertAcceptanceShouldUpdateExplanation()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:30 IST" name="alertAcceptanceShouldUpdateExplanation" description="Accept alert and verify result explanation" finished-at="2026-05-17T09:58:34 IST" duration-ms="3011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- alertAcceptanceShouldUpdateExplanation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:34 IST" name="tearDown" finished-at="2026-05-17T09:58:34 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:34 IST" name="setUp" finished-at="2026-05-17T09:58:35 IST" duration-ms="894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="alertShouldBeAcceptedWithExpectedMessage()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:35 IST" name="alertShouldBeAcceptedWithExpectedMessage" description="Accept alert and verify alert text" finished-at="2026-05-17T09:58:38 IST" duration-ms="3171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- alertShouldBeAcceptedWithExpectedMessage -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:37 IST" name="setUp" finished-at="2026-05-17T09:58:38 IST" duration-ms="924" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="confirmShouldReturnFalseWhenDismissed()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:38 IST" name="confirmShouldReturnFalseWhenDismissed" description="Dismiss confirm dialog and verify false result" finished-at="2026-05-17T09:58:40 IST" duration-ms="2860" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confirmShouldReturnFalseWhenDismissed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:38 IST" name="tearDown" finished-at="2026-05-17T09:58:38 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:38 IST" name="setUp" finished-at="2026-05-17T09:58:39 IST" duration-ms="1131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="confirmShouldReturnTrueWhenAccepted()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:39 IST" name="confirmShouldReturnTrueWhenAccepted" description="Accept confirm dialog and verify true result" finished-at="2026-05-17T09:58:43 IST" duration-ms="3466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confirmShouldReturnTrueWhenAccepted -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:40 IST" name="tearDown" finished-at="2026-05-17T09:58:41 IST" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:41 IST" name="setUp" finished-at="2026-05-17T09:58:42 IST" duration-ms="1050" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="promptShouldReturnEnteredText()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:42 IST" name="promptShouldReturnEnteredText" description="Prompt dialog should echo entered text" finished-at="2026-05-17T09:58:45 IST" duration-ms="3331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- promptShouldReturnEnteredText -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:43 IST" name="tearDown" finished-at="2026-05-17T09:58:43 IST" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.AlertTests@564fabc8]" started-at="2026-05-17T09:58:45 IST" name="tearDown" finished-at="2026-05-17T09:58:46 IST" duration-ms="440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.AlertTests -->
+      <class name="com.adminpanel.tests.DynamicTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:43 IST" name="setUp" finished-at="2026-05-17T09:58:44 IST" duration-ms="982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="countdownComponentShouldBecomeVisible()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:44 IST" name="countdownComponentShouldBecomeVisible" description="Verify countdown component becomes visible without redirect" finished-at="2026-05-17T09:58:47 IST" duration-ms="3090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countdownComponentShouldBecomeVisible -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:46 IST" name="setUp" finished-at="2026-05-17T09:58:47 IST" duration-ms="966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dynamicButtonSequenceShouldComplete()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:47 IST" name="dynamicButtonSequenceShouldComplete" description="Click all dynamically appearing buttons and verify completion message" finished-at="2026-05-17T09:58:57 IST" duration-ms="10403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dynamicButtonSequenceShouldComplete -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:47 IST" name="tearDown" finished-at="2026-05-17T09:58:48 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:48 IST" name="setUp" finished-at="2026-05-17T09:58:49 IST" duration-ms="960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dynamicInstructionMessageShouldBeVisible()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:49 IST" name="dynamicInstructionMessageShouldBeVisible" description="Verify dynamic page instruction message is visible before interaction" finished-at="2026-05-17T09:58:51 IST" duration-ms="2534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dynamicInstructionMessageShouldBeVisible -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:51 IST" name="tearDown" finished-at="2026-05-17T09:58:52 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:52 IST" name="setUp" finished-at="2026-05-17T09:58:52 IST" duration-ms="845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="javascriptRedirectShouldReachDestination()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:52 IST" name="javascriptRedirectShouldReachDestination" description="Verify redirect lands on expected destination" finished-at="2026-05-17T09:58:58 IST" duration-ms="6038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- javascriptRedirectShouldReachDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:57 IST" name="tearDown" finished-at="2026-05-17T09:58:57 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DynamicTests@16d04d3d]" started-at="2026-05-17T09:58:58 IST" name="tearDown" finished-at="2026-05-17T09:58:59 IST" duration-ms="548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.DynamicTests -->
+      <class name="com.adminpanel.tests.DashboardTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:35 IST" name="setUp" finished-at="2026-05-17T09:57:38 IST" duration-ms="3115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:35 IST" name="setUp" finished-at="2026-05-17T09:57:38 IST" duration-ms="3098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dashboardPagesAreaShouldOpen()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:38 IST" name="dashboardPagesAreaShouldOpen" description="Verify dashboard can navigate to Pages area" finished-at="2026-05-17T09:57:45 IST" duration-ms="7257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardPagesAreaShouldOpen -->
+        <test-method signature="dashboardHeadingShouldBeVisible()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:38 IST" name="dashboardHeadingShouldBeVisible" description="Verify AdminPanel practice dashboard loads with expected heading" finished-at="2026-05-17T09:57:41 IST" duration-ms="3625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardHeadingShouldBeVisible -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:41 IST" name="tearDown" finished-at="2026-05-17T09:57:42 IST" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:42 IST" name="setUp" finished-at="2026-05-17T09:57:43 IST" duration-ms="985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dashboardPrimaryNavigationShouldBeVisible()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:43 IST" name="dashboardPrimaryNavigationShouldBeVisible" description="Verify primary navigation areas are visible on the dashboard" finished-at="2026-05-17T09:57:46 IST" duration-ms="2940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardPrimaryNavigationShouldBeVisible -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:45 IST" name="tearDown" finished-at="2026-05-17T09:57:46 IST" duration-ms="565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.DashboardTests@694abbdc]" started-at="2026-05-17T09:57:46 IST" name="tearDown" finished-at="2026-05-17T09:57:47 IST" duration-ms="1500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.DashboardTests -->
+      <class name="com.adminpanel.tests.FrameTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:58:57 IST" name="setUp" finished-at="2026-05-17T09:58:58 IST" duration-ms="1021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="defaultContentShouldRemainAccessibleAfterFrameSwitch()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:58:58 IST" name="defaultContentShouldRemainAccessibleAfterFrameSwitch" description="Switch back to default content and verify main page remains accessible" finished-at="2026-05-17T09:59:02 IST" duration-ms="3515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- defaultContentShouldRemainAccessibleAfterFrameSwitch -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:58:59 IST" name="setUp" finished-at="2026-05-17T09:59:00 IST" duration-ms="882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="firstIframeContentShouldBeReadable()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:00 IST" name="firstIframeContentShouldBeReadable" description="Switch to iframe and verify text content is readable" finished-at="2026-05-17T09:59:02 IST" duration-ms="2495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstIframeContentShouldBeReadable -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:02 IST" name="tearDown" finished-at="2026-05-17T09:59:02 IST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:02 IST" name="setUp" finished-at="2026-05-17T09:59:03 IST" duration-ms="966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:02 IST" name="tearDown" finished-at="2026-05-17T09:59:03 IST" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:03 IST" name="setUp" finished-at="2026-05-17T09:59:04 IST" duration-ms="1299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="framePageHeadingShouldBeVisible()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:03 IST" name="framePageHeadingShouldBeVisible" description="Verify main frame page heading is available" finished-at="2026-05-17T09:59:06 IST" duration-ms="2563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- framePageHeadingShouldBeVisible -->
+        <test-method signature="iframeShouldExposeNestedContent()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:04 IST" name="iframeShouldExposeNestedContent" description="Verify iframe has accessible list or text content" finished-at="2026-05-17T09:59:06 IST" duration-ms="2326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iframeShouldExposeNestedContent -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:06 IST" name="tearDown" finished-at="2026-05-17T09:59:06 IST" duration-ms="434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.FrameTests@49ec71f8]" started-at="2026-05-17T09:59:06 IST" name="tearDown" finished-at="2026-05-17T09:59:07 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.FrameTests -->
+      <class name="com.adminpanel.tests.EvidenceFailureTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.EvidenceFailureTests@1d2adfbe]" started-at="2026-05-17T09:59:06 IST" name="setUp" finished-at="2026-05-17T09:59:08 IST" duration-ms="1684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.adminpanel.tests.EvidenceFailureTests@1d2adfbe]" started-at="2026-05-17T09:59:07 IST" name="setUp" finished-at="2026-05-17T09:59:08 IST" duration-ms="1561" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="intentionalDashboardTitleFailureForScreenshotEvidence()[pri:0, instance:com.adminpanel.tests.EvidenceFailureTests@1d2adfbe]" started-at="2026-05-17T09:59:08 IST" name="intentionalDashboardTitleFailureForScreenshotEvidence" description="Intentional failure to prove screenshot capture and report failure styling" finished-at="2026-05-17T09:59:12 IST" duration-ms="3751" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Impossible Admin Dashboard Title] but found [Software Testing Practice Pages]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Impossible Admin Dashboard Title] but found [Software Testing Practice Pages]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.adminpanel.tests.EvidenceFailureTests.intentionalDashboardTitleFailureForScreenshotEvidence(EvidenceFailureTests.java:13)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intentionalDashboardTitleFailureForScreenshotEvidence -->
+        <test-method signature="intentionalPromptFailureForScreenshotEvidence()[pri:0, instance:com.adminpanel.tests.EvidenceFailureTests@1d2adfbe]" started-at="2026-05-17T09:59:08 IST" name="intentionalPromptFailureForScreenshotEvidence" description="Intentional failure to prove prompt screenshot attachment in ExtentReports" finished-at="2026-05-17T09:59:12 IST" duration-ms="4203" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [This value is intentionally wrong for screenshot evidence] but found [AdminPanel prompt evidence]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [This value is intentionally wrong for screenshot evidence] but found [AdminPanel prompt evidence]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.adminpanel.tests.EvidenceFailureTests.intentionalPromptFailureForScreenshotEvidence(EvidenceFailureTests.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intentionalPromptFailureForScreenshotEvidence -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.EvidenceFailureTests@1d2adfbe]" started-at="2026-05-17T09:59:12 IST" name="tearDown" finished-at="2026-05-17T09:59:13 IST" duration-ms="971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adminpanel.tests.EvidenceFailureTests@1d2adfbe]" started-at="2026-05-17T09:59:13 IST" name="tearDown" finished-at="2026-05-17T09:59:13 IST" duration-ms="483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.adminpanel.tests.EvidenceFailureTests -->
+    </test> <!-- AdminPanel Functional Regression -->
+  </suite> <!-- AdminPanel Selenium Suite -->
+</testng-results>

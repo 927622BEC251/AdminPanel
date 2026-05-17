@@ -1,0 +1,40 @@
+{
+  "dashboard": {
+    "titleKeyword": "Testing",
+    "pagesLinkText": "Pages"
+  },
+  "form": {
+    "emptyDefaultComment": "Comments...",
+    "defaultCheckbox": "cb3",
+    "defaultRadio": "rd2",
+    "defaultDropdown": "dd3"
+  },
+  "table": {
+    "headers": ["Name", "Amount"],
+    "firstName": "Alan",
+    "dynamicCaption": "Admin Audit Matrix",
+    "dynamicTableId": "admin-audit-table",
+    "dynamicJson": "[{\"name\":\"Zara\",\"age\":31},{\"name\":\"Amir\",\"age\":28},{\"name\":\"Nila\",\"age\":35}]",
+    "expectedDynamicName": "Zara"
+  },
+  "alerts": {
+    "alertMessage": "I am an alert box!",
+    "alertExplanation": "You triggered and handled the alert dialog",
+    "confirmAccepted": "true",
+    "confirmDismissed": "false",
+    "promptText": "AdminPanel prompt evidence"
+  },
+  "dynamic": {
+    "buttonSequence": ["button00", "button01", "button02", "button03"],
+    "buttonCompleteMessage": "All Buttons Clicked",
+    "redirectLandingText": "You have been successfully redirected"
+  },
+  "frames": {
+    "expectedListText": "Nested Page Example",
+    "mainHeading": "Frames Example"
+  },
+  "intentionalFailures": {
+    "wrongDashboardTitle": "Impossible Admin Dashboard Title",
+    "wrongPromptResult": "This value is intentionally wrong for screenshot evidence"
+  }
+}

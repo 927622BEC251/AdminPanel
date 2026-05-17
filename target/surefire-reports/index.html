@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" class="navigator-link">
+              <span class="suite-name border-failed">AdminPanel Selenium Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span>C:\Users\Yoges\Downloads\Automation Projects\AdminPanel\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-AdminPanel_Selenium_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">32 methods, 2 failed,   30 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" class="hide-methods failed suite-AdminPanel_Selenium_Suite"> (hide)</a> <!-- hide-methods failed suite-AdminPanel_Selenium_Suite -->
+                      <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" class="show-methods failed suite-AdminPanel_Selenium_Suite"> (show)</a> <!-- show-methods failed suite-AdminPanel_Selenium_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-AdminPanel_Selenium_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.EvidenceFailureTests" class="method navigator-link" hash-for-method="intentionalDashboardTitleFailureForScreenshotEvidence">intentionalDashboardTitleFailureForScreenshotEvidence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.EvidenceFailureTests" class="method navigator-link" hash-for-method="intentionalPromptFailureForScreenshotEvidence">intentionalPromptFailureForScreenshotEvidence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-AdminPanel_Selenium_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" class="hide-methods passed suite-AdminPanel_Selenium_Suite"> (hide)</a> <!-- hide-methods passed suite-AdminPanel_Selenium_Suite -->
+                      <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" class="show-methods passed suite-AdminPanel_Selenium_Suite"> (show)</a> <!-- show-methods passed suite-AdminPanel_Selenium_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-AdminPanel_Selenium_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.AlertTests" class="method navigator-link" hash-for-method="alertAcceptanceShouldUpdateExplanation">alertAcceptanceShouldUpdateExplanation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.AlertTests" class="method navigator-link" hash-for-method="alertShouldBeAcceptedWithExpectedMessage">alertShouldBeAcceptedWithExpectedMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.AlertTests" class="method navigator-link" hash-for-method="confirmShouldReturnFalseWhenDismissed">confirmShouldReturnFalseWhenDismissed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.AlertTests" class="method navigator-link" hash-for-method="confirmShouldReturnTrueWhenAccepted">confirmShouldReturnTrueWhenAccepted</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DynamicTests" class="method navigator-link" hash-for-method="countdownComponentShouldBecomeVisible">countdownComponentShouldBecomeVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DashboardTests" class="method navigator-link" hash-for-method="dashboardHeadingShouldBeVisible">dashboardHeadingShouldBeVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DashboardTests" class="method navigator-link" hash-for-method="dashboardPagesAreaShouldOpen">dashboardPagesAreaShouldOpen</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DashboardTests" class="method navigator-link" hash-for-method="dashboardPrimaryNavigationShouldBeVisible">dashboardPrimaryNavigationShouldBeVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FrameTests" class="method navigator-link" hash-for-method="defaultContentShouldRemainAccessibleAfterFrameSwitch">defaultContentShouldRemainAccessibleAfterFrameSwitch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="dropdownSelectionShouldRoundTrip">dropdownSelectionShouldRoundTrip</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DynamicTests" class="method navigator-link" hash-for-method="dynamicButtonSequenceShouldComplete">dynamicButtonSequenceShouldComplete</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DynamicTests" class="method navigator-link" hash-for-method="dynamicInstructionMessageShouldBeVisible">dynamicInstructionMessageShouldBeVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.TableTests" class="method navigator-link" hash-for-method="dynamicTableShouldRefreshWithCustomData">dynamicTableShouldRefreshWithCustomData</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="emptyFormSubmissionShouldReachResultsPage">emptyFormSubmissionShouldReachResultsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FrameTests" class="method navigator-link" hash-for-method="firstIframeContentShouldBeReadable">firstIframeContentShouldBeReadable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="formDefaultValuesShouldBePresent">formDefaultValuesShouldBePresent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FrameTests" class="method navigator-link" hash-for-method="framePageHeadingShouldBeVisible">framePageHeadingShouldBeVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.TableTests" class="method navigator-link" hash-for-method="generatedTableShouldExposeRowDataAndCopyControl">generatedTableShouldExposeRowDataAndCopyControl</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FrameTests" class="method navigator-link" hash-for-method="iframeShouldExposeNestedContent">iframeShouldExposeNestedContent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.DynamicTests" class="method navigator-link" hash-for-method="javascriptRedirectShouldReachDestination">javascriptRedirectShouldReachDestination</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.AlertTests" class="method navigator-link" hash-for-method="promptShouldReturnEnteredText">promptShouldReturnEnteredText</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="resetButtonShouldRestoreDefaults">resetButtonShouldRestoreDefaults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.TableTests" class="method navigator-link" hash-for-method="staticTableAmountColumnShouldBeSortableForValidation">staticTableAmountColumnShouldBeSortableForValidation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.TableTests" class="method navigator-link" hash-for-method="staticTableFirstCellShouldMatchExpectedData">staticTableFirstCellShouldMatchExpectedData</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.TableTests" class="method navigator-link" hash-for-method="staticTableHeadersShouldBePresent">staticTableHeadersShouldBePresent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.TableTests" class="method navigator-link" hash-for-method="staticTableRowsShouldBeDisplayed">staticTableRowsShouldBeDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="submitValidFormShouldShowSubmittedValues({caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified da...)">submitValidFormShouldShowSubmittedValues({caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified da...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="submitValidFormShouldShowSubmittedValues({caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Bound...)">submitValidFormShouldShowSubmittedValues({caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Bound...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="submitValidFormShouldShowSubmittedValues({caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., che...)">submitValidFormShouldShowSubmittedValues({caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., che...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AdminPanel_Selenium_Suite" title="com.adminpanel.tests.FormTests" class="method navigator-link" hash-for-method="submitValidFormShouldShowSubmittedValues({caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII...)">submitValidFormShouldShowSubmittedValues({caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-AdminPanel_Selenium_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-AdminPanel_Selenium_Suite" class="panel AdminPanel_Selenium_Suite">
+          <div class="suite-AdminPanel_Selenium_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.adminpanel.tests.EvidenceFailureTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="intentionalDashboardTitleFailureForScreenshotEvidence">
+                  </a> <!-- intentionalDashboardTitleFailureForScreenshotEvidence -->
+                  <span class="method-name">intentionalDashboardTitleFailureForScreenshotEvidence</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [Impossible Admin Dashboard Title] but found [Software Testing Practice Pages]
+	at com.adminpanel.tests.EvidenceFailureTests.intentionalDashboardTitleFailureForScreenshotEvidence(EvidenceFailureTests.java:13)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 17 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Intentional failure to prove screenshot capture and report failure styling)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="intentionalPromptFailureForScreenshotEvidence">
+                  </a> <!-- intentionalPromptFailureForScreenshotEvidence -->
+                  <span class="method-name">intentionalPromptFailureForScreenshotEvidence</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [This value is intentionally wrong for screenshot evidence] but found [AdminPanel prompt evidence]
+	at com.adminpanel.tests.EvidenceFailureTests.intentionalPromptFailureForScreenshotEvidence(EvidenceFailureTests.java:20)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 17 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Intentional failure to prove prompt screenshot attachment in ExtentReports)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-failed -->
+          <div class="suite-AdminPanel_Selenium_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.adminpanel.tests.DashboardTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="dashboardHeadingShouldBeVisible">
+                  </a> <!-- dashboardHeadingShouldBeVisible -->
+                  <span class="method-name">dashboardHeadingShouldBeVisible</span>
+                  <em>
+(Verify AdminPanel practice dashboard loads with expected heading)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="dashboardPagesAreaShouldOpen">
+                  </a> <!-- dashboardPagesAreaShouldOpen -->
+                  <span class="method-name">dashboardPagesAreaShouldOpen</span>
+                  <em>
+(Verify dashboard can navigate to Pages area)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="dashboardPrimaryNavigationShouldBeVisible">
+                  </a> <!-- dashboardPrimaryNavigationShouldBeVisible -->
+                  <span class="method-name">dashboardPrimaryNavigationShouldBeVisible</span>
+                  <em>
+(Verify primary navigation areas are visible on the dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-passed -->
+          <div class="suite-AdminPanel_Selenium_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.adminpanel.tests.AlertTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="alertAcceptanceShouldUpdateExplanation">
+                  </a> <!-- alertAcceptanceShouldUpdateExplanation -->
+                  <span class="method-name">alertAcceptanceShouldUpdateExplanation</span>
+                  <em>
+(Accept alert and verify result explanation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="alertShouldBeAcceptedWithExpectedMessage">
+                  </a> <!-- alertShouldBeAcceptedWithExpectedMessage -->
+                  <span class="method-name">alertShouldBeAcceptedWithExpectedMessage</span>
+                  <em>
+(Accept alert and verify alert text)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="confirmShouldReturnFalseWhenDismissed">
+                  </a> <!-- confirmShouldReturnFalseWhenDismissed -->
+                  <span class="method-name">confirmShouldReturnFalseWhenDismissed</span>
+                  <em>
+(Dismiss confirm dialog and verify false result)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="confirmShouldReturnTrueWhenAccepted">
+                  </a> <!-- confirmShouldReturnTrueWhenAccepted -->
+                  <span class="method-name">confirmShouldReturnTrueWhenAccepted</span>
+                  <em>
+(Accept confirm dialog and verify true result)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="promptShouldReturnEnteredText">
+                  </a> <!-- promptShouldReturnEnteredText -->
+                  <span class="method-name">promptShouldReturnEnteredText</span>
+                  <em>
+(Prompt dialog should echo entered text)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-passed -->
+          <div class="suite-AdminPanel_Selenium_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.adminpanel.tests.FrameTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="defaultContentShouldRemainAccessibleAfterFrameSwitch">
+                  </a> <!-- defaultContentShouldRemainAccessibleAfterFrameSwitch -->
+                  <span class="method-name">defaultContentShouldRemainAccessibleAfterFrameSwitch</span>
+                  <em>
+(Switch back to default content and verify main page remains accessible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="firstIframeContentShouldBeReadable">
+                  </a> <!-- firstIframeContentShouldBeReadable -->
+                  <span class="method-name">firstIframeContentShouldBeReadable</span>
+                  <em>
+(Switch to iframe and verify text content is readable)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="framePageHeadingShouldBeVisible">
+                  </a> <!-- framePageHeadingShouldBeVisible -->
+                  <span class="method-name">framePageHeadingShouldBeVisible</span>
+                  <em>
+(Verify main frame page heading is available)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="iframeShouldExposeNestedContent">
+                  </a> <!-- iframeShouldExposeNestedContent -->
+                  <span class="method-name">iframeShouldExposeNestedContent</span>
+                  <em>
+(Verify iframe has accessible list or text content)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-passed -->
+          <div class="suite-AdminPanel_Selenium_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.adminpanel.tests.TableTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="dynamicTableShouldRefreshWithCustomData">
+                  </a> <!-- dynamicTableShouldRefreshWithCustomData -->
+                  <span class="method-name">dynamicTableShouldRefreshWithCustomData</span>
+                  <em>
+(Verify dynamic table can be rebuilt with admin audit data)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="generatedTableShouldExposeRowDataAndCopyControl">
+                  </a> <!-- generatedTableShouldExposeRowDataAndCopyControl -->
+                  <span class="method-name">generatedTableShouldExposeRowDataAndCopyControl</span>
+                  <em>
+(Verify generated table contains expected row data and widget control)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="staticTableAmountColumnShouldBeSortableForValidation">
+                  </a> <!-- staticTableAmountColumnShouldBeSortableForValidation -->
+                  <span class="method-name">staticTableAmountColumnShouldBeSortableForValidation</span>
+                  <em>
+(Verify amount column data can be sorted for table validation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="staticTableFirstCellShouldMatchExpectedData">
+                  </a> <!-- staticTableFirstCellShouldMatchExpectedData -->
+                  <span class="method-name">staticTableFirstCellShouldMatchExpectedData</span>
+                  <em>
+(Verify first row data is accessible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="staticTableHeadersShouldBePresent">
+                  </a> <!-- staticTableHeadersShouldBePresent -->
+                  <span class="method-name">staticTableHeadersShouldBePresent</span>
+                  <em>
+(Verify static table headers are present)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="staticTableRowsShouldBeDisplayed">
+                  </a> <!-- staticTableRowsShouldBeDisplayed -->
+                  <span class="method-name">staticTableRowsShouldBeDisplayed</span>
+                  <em>
+(Verify static table rows are displayed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-passed -->
+          <div class="suite-AdminPanel_Selenium_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.adminpanel.tests.FormTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="dropdownSelectionShouldRoundTrip">
+                  </a> <!-- dropdownSelectionShouldRoundTrip -->
+                  <span class="method-name">dropdownSelectionShouldRoundTrip</span>
+                  <em>
+(Verify selected dropdown value is reflected after submit)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="emptyFormSubmissionShouldReachResultsPage">
+                  </a> <!-- emptyFormSubmissionShouldReachResultsPage -->
+                  <span class="method-name">emptyFormSubmissionShouldReachResultsPage</span>
+                  <em>
+(Submit empty form and verify the application still returns a submitted values page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="formDefaultValuesShouldBePresent">
+                  </a> <!-- formDefaultValuesShouldBePresent -->
+                  <span class="method-name">formDefaultValuesShouldBePresent</span>
+                  <em>
+(Verify form opens with expected default comment and selections)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="resetButtonShouldRestoreDefaults">
+                  </a> <!-- resetButtonShouldRestoreDefaults -->
+                  <span class="method-name">resetButtonShouldRestoreDefaults</span>
+                  <em>
+(Verify reset restores form defaults)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="submitValidFormShouldShowSubmittedValues({caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified da...)">
+                  </a> <!-- submitValidFormShouldShowSubmittedValues({caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified da...) -->
+                  <span class="method-name">submitValidFormShouldShowSubmittedValues</span>
+                  <span class="parameters">({caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified dashboard user with multiline-safe notes., checkboxValues=[cb1, cb3], radioValue=rd1, multiSelectValues=[ms1, ms4], dropdownValue=dd5, expectedDropdown=dd5})</span>
+                  <em>
+(Submit the HTML form with external JSON data and verify confirmation output)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="submitValidFormShouldShowSubmittedValues({caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Bound...)">
+                  </a> <!-- submitValidFormShouldShowSubmittedValues({caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Bound...) -->
+                  <span class="method-name">submitValidFormShouldShowSubmittedValues</span>
+                  <span class="parameters">({caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Boundary note 0123456789 ABC xyz., checkboxValues=[cb2], radioValue=rd3, multiSelectValues=[ms2, ms3], dropdownValue=dd2, expectedDropdown=dd2})</span>
+                  <em>
+(Submit the HTML form with external JSON data and verify confirmation output)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="submitValidFormShouldShowSubmittedValues({caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., che...)">
+                  </a> <!-- submitValidFormShouldShowSubmittedValues({caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., che...) -->
+                  <span class="method-name">submitValidFormShouldShowSubmittedValues</span>
+                  <span class="parameters">({caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., checkboxValues=[cb3], radioValue=rd2, multiSelectValues=[ms4], dropdownValue=dd3, expectedDropdown=dd3})</span>
+                  <em>
+(Submit the HTML form with external JSON data and verify confirmation output)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="submitValidFormShouldShowSubmittedValues({caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII...)">
+                  </a> <!-- submitValidFormShouldShowSubmittedValues({caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII...) -->
+                  <span class="method-name">submitValidFormShouldShowSubmittedValues</span>
+                  <span class="parameters">({caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII-safe symbols !@#$% for validation., checkboxValues=[cb1, cb2, cb3], radioValue=rd1, multiSelectValues=[ms1, ms2, ms4], dropdownValue=dd6, expectedDropdown=dd6})</span>
+                  <em>
+(Submit the HTML form with external JSON data and verify confirmation output)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-passed -->
+          <div class="suite-AdminPanel_Selenium_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.adminpanel.tests.DynamicTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="countdownComponentShouldBecomeVisible">
+                  </a> <!-- countdownComponentShouldBecomeVisible -->
+                  <span class="method-name">countdownComponentShouldBecomeVisible</span>
+                  <em>
+(Verify countdown component becomes visible without redirect)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="dynamicButtonSequenceShouldComplete">
+                  </a> <!-- dynamicButtonSequenceShouldComplete -->
+                  <span class="method-name">dynamicButtonSequenceShouldComplete</span>
+                  <em>
+(Click all dynamically appearing buttons and verify completion message)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="dynamicInstructionMessageShouldBeVisible">
+                  </a> <!-- dynamicInstructionMessageShouldBeVisible -->
+                  <span class="method-name">dynamicInstructionMessageShouldBeVisible</span>
+                  <em>
+(Verify dynamic page instruction message is visible before interaction)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="javascriptRedirectShouldReachDestination">
+                  </a> <!-- javascriptRedirectShouldReachDestination -->
+                  <span class="method-name">javascriptRedirectShouldReachDestination</span>
+                  <em>
+(Verify redirect lands on expected destination)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AdminPanel_Selenium_Suite-class-passed -->
+        </div> <!-- panel AdminPanel_Selenium_Suite -->
+        <div panel-name="test-xml-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Yoges\Downloads\Automation Projects\AdminPanel\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;2&quot; parallel=&quot;methods&quot; name=&quot;AdminPanel Selenium Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.adminpanel.listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;methods&quot; name=&quot;AdminPanel Functional Regression&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.adminpanel.tests.DashboardTests&quot;/&gt;
+      &lt;class name=&quot;com.adminpanel.tests.FormTests&quot;/&gt;
+      &lt;class name=&quot;com.adminpanel.tests.TableTests&quot;/&gt;
+      &lt;class name=&quot;com.adminpanel.tests.AlertTests&quot;/&gt;
+      &lt;class name=&quot;com.adminpanel.tests.DynamicTests&quot;/&gt;
+      &lt;class name=&quot;com.adminpanel.tests.FrameTests&quot;/&gt;
+      &lt;class name=&quot;com.adminpanel.tests.EvidenceFailureTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- AdminPanel Functional Regression --&gt;
+&lt;/suite&gt; &lt;!-- AdminPanel Selenium Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for AdminPanel Selenium Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">AdminPanel Functional Regression (7 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for AdminPanel Selenium Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for AdminPanel Selenium Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_AdminPanel_Selenium_Suite');
+function tableData_AdminPanel_Selenium_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(32);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'dynamicButtonSequenceShouldComplete')
+data.setCell(0, 2, 'com.adminpanel.tests.DynamicTests')
+data.setCell(0, 3, 10403);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'submitValidFormShouldShowSubmittedValues')
+data.setCell(1, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(1, 3, 9351);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'submitValidFormShouldShowSubmittedValues')
+data.setCell(2, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(2, 3, 9151);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'submitValidFormShouldShowSubmittedValues')
+data.setCell(3, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(3, 3, 8038);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'submitValidFormShouldShowSubmittedValues')
+data.setCell(4, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(4, 3, 7457);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'dashboardPagesAreaShouldOpen')
+data.setCell(5, 2, 'com.adminpanel.tests.DashboardTests')
+data.setCell(5, 3, 7257);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'javascriptRedirectShouldReachDestination')
+data.setCell(6, 2, 'com.adminpanel.tests.DynamicTests')
+data.setCell(6, 3, 6038);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'dynamicTableShouldRefreshWithCustomData')
+data.setCell(7, 2, 'com.adminpanel.tests.TableTests')
+data.setCell(7, 3, 5897);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'generatedTableShouldExposeRowDataAndCopyControl')
+data.setCell(8, 2, 'com.adminpanel.tests.TableTests')
+data.setCell(8, 3, 5663);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'dropdownSelectionShouldRoundTrip')
+data.setCell(9, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(9, 3, 5487);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'emptyFormSubmissionShouldReachResultsPage')
+data.setCell(10, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(10, 3, 4592);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'intentionalPromptFailureForScreenshotEvidence')
+data.setCell(11, 2, 'com.adminpanel.tests.EvidenceFailureTests')
+data.setCell(11, 3, 4203);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'resetButtonShouldRestoreDefaults')
+data.setCell(12, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(12, 3, 4135);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'intentionalDashboardTitleFailureForScreenshotEvidence')
+data.setCell(13, 2, 'com.adminpanel.tests.EvidenceFailureTests')
+data.setCell(13, 3, 3751);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'dashboardHeadingShouldBeVisible')
+data.setCell(14, 2, 'com.adminpanel.tests.DashboardTests')
+data.setCell(14, 3, 3625);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'defaultContentShouldRemainAccessibleAfterFrameSwitch')
+data.setCell(15, 2, 'com.adminpanel.tests.FrameTests')
+data.setCell(15, 3, 3515);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'confirmShouldReturnTrueWhenAccepted')
+data.setCell(16, 2, 'com.adminpanel.tests.AlertTests')
+data.setCell(16, 3, 3466);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'promptShouldReturnEnteredText')
+data.setCell(17, 2, 'com.adminpanel.tests.AlertTests')
+data.setCell(17, 3, 3331);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'alertShouldBeAcceptedWithExpectedMessage')
+data.setCell(18, 2, 'com.adminpanel.tests.AlertTests')
+data.setCell(18, 3, 3171);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'staticTableFirstCellShouldMatchExpectedData')
+data.setCell(19, 2, 'com.adminpanel.tests.TableTests')
+data.setCell(19, 3, 3139);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'countdownComponentShouldBecomeVisible')
+data.setCell(20, 2, 'com.adminpanel.tests.DynamicTests')
+data.setCell(20, 3, 3090);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'alertAcceptanceShouldUpdateExplanation')
+data.setCell(21, 2, 'com.adminpanel.tests.AlertTests')
+data.setCell(21, 3, 3011);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'dashboardPrimaryNavigationShouldBeVisible')
+data.setCell(22, 2, 'com.adminpanel.tests.DashboardTests')
+data.setCell(22, 3, 2940);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'formDefaultValuesShouldBePresent')
+data.setCell(23, 2, 'com.adminpanel.tests.FormTests')
+data.setCell(23, 3, 2926);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'confirmShouldReturnFalseWhenDismissed')
+data.setCell(24, 2, 'com.adminpanel.tests.AlertTests')
+data.setCell(24, 3, 2860);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'framePageHeadingShouldBeVisible')
+data.setCell(25, 2, 'com.adminpanel.tests.FrameTests')
+data.setCell(25, 3, 2563);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'staticTableAmountColumnShouldBeSortableForValidation')
+data.setCell(26, 2, 'com.adminpanel.tests.TableTests')
+data.setCell(26, 3, 2548);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'dynamicInstructionMessageShouldBeVisible')
+data.setCell(27, 2, 'com.adminpanel.tests.DynamicTests')
+data.setCell(27, 3, 2534);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'firstIframeContentShouldBeReadable')
+data.setCell(28, 2, 'com.adminpanel.tests.FrameTests')
+data.setCell(28, 3, 2495);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'staticTableHeadersShouldBePresent')
+data.setCell(29, 2, 'com.adminpanel.tests.TableTests')
+data.setCell(29, 3, 2402);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'iframeShouldExposeNestedContent')
+data.setCell(30, 2, 'com.adminpanel.tests.FrameTests')
+data.setCell(30, 3, 2326);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'staticTableRowsShouldBeDisplayed')
+data.setCell(31, 2, 'com.adminpanel.tests.TableTests')
+data.setCell(31, 3, 2307);
+window.suiteTableData['AdminPanel_Selenium_Suite']= { tableData: data, tableDiv: 'times-div-AdminPanel_Selenium_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-AdminPanel_Selenium_Suite">
+              </div> <!-- times-div-AdminPanel_Selenium_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for AdminPanel Selenium Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-AdminPanel_Selenium_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.DashboardTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">dashboardPagesAreaShouldOpen</span>
+                <span class="method-start">3101 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">dashboardHeadingShouldBeVisible</span>
+                <span class="method-start">3115 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">6756 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">7233 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">dashboardPrimaryNavigationShouldBeVisible</span>
+                <span class="method-start">8218 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">10370 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">10936 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.DashboardTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">11160 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">dropdownSelectionShouldRoundTrip</span>
+                <span class="method-start">12229 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">12663 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">emptyFormSubmissionShouldReachResultsPage</span>
+                <span class="method-start">13619 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">17719 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">18034 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">18212 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">18642 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">formDefaultValuesShouldBePresent</span>
+                <span class="method-start">19033 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">resetButtonShouldRestoreDefaults</span>
+                <span class="method-start">19832 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">21961 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">22498 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">submitValidFormShouldShowSubmittedValues({caseName=standard-admin-profile, username=admin_primary, password=Admin@12345, comments=Verified da...)</span>
+                <span class="method-start">23430 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">23969 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.TableTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">24183 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">dynamicTableShouldRefreshWithCustomData</span>
+                <span class="method-start">25115 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">31013 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">31266 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">generatedTableShouldExposeRowDataAndCopyControl</span>
+                <span class="method-start">32197 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">32583 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">32876 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">submitValidFormShouldShowSubmittedValues({caseName=auditor-boundary-text, username=audit_user_2026, password=Audit@Boundary99, comments=Bound...)</span>
+                <span class="method-start">33832 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.TableTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">37861 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">38110 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">staticTableAmountColumnShouldBeSortableForValidation</span>
+                <span class="method-start">38999 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">41549 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">41869 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">staticTableFirstCellShouldMatchExpectedData</span>
+                <span class="method-start">42796 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">43187 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">43664 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">submitValidFormShouldShowSubmittedValues({caseName=ops-minimal-selection, username=ops, password=Ops@1, comments=Small valid submission., che...)</span>
+                <span class="method-start">44732 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.TableTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">45936 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">46305 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">staticTableHeadersShouldBePresent</span>
+                <span class="method-start">47378 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">49782 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">50095 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">staticTableRowsShouldBeDisplayed</span>
+                <span class="method-start">51079 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">52771 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">53074 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.TableTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">53387 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">submitValidFormShouldShowSubmittedValues({caseName=unicode-safe-business-text, username=business_user, password=Business@2026, comments=ASCII...)</span>
+                <span class="method-start">54146 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.AlertTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">54785 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">alertAcceptanceShouldUpdateExplanation</span>
+                <span class="method-start">55816 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">58828 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">59108 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">alertShouldBeAcceptedWithExpectedMessage</span>
+                <span class="method-start">60002 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FormTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">61605 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.AlertTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">61961 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">confirmShouldReturnFalseWhenDismissed</span>
+                <span class="method-start">62885 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">63181 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">63534 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">confirmShouldReturnTrueWhenAccepted</span>
+                <span class="method-start">64665 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">65746 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">66281 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">promptShouldReturnEnteredText</span>
+                <span class="method-start">67332 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">68147 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.DynamicTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">68648 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">countdownComponentShouldBecomeVisible</span>
+                <span class="method-start">69631 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.AlertTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">70664 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.DynamicTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">71105 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">dynamicButtonSequenceShouldComplete</span>
+                <span class="method-start">72072 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">72723 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">73154 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">dynamicInstructionMessageShouldBeVisible</span>
+                <span class="method-start">74114 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">76649 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">76899 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">javascriptRedirectShouldReachDestination</span>
+                <span class="method-start">77744 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">82477 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FrameTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">82792 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.DynamicTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">83783 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FrameTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">defaultContentShouldRemainAccessibleAfterFrameSwitch</span>
+                <span class="method-start">83813 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">84333 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">firstIframeContentShouldBeReadable</span>
+                <span class="method-start">85215 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">87328 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">87620 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">87712 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">88050 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">framePageHeadingShouldBeVisible</span>
+                <span class="method-start">88586 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">iframeShouldExposeNestedContent</span>
+                <span class="method-start">89349 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">91150 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.EvidenceFailureTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">91586 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.FrameTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">91676 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.adminpanel.tests.EvidenceFailureTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">92011 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">intentionalDashboardTitleFailureForScreenshotEvidence</span>
+                <span class="method-start">93271 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">intentionalPromptFailureForScreenshotEvidence</span>
+                <span class="method-start">93573 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">97513 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">98164 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
